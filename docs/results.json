@@ -1,0 +1,80 @@
+{
+  "repositories": 1001,
+  "train": 619,
+  "test": 382,
+  "alive_rate_train": 0.3861066235864297,
+  "alive_rate_test": 0.4162303664921466,
+  "models": {
+    "Always the most common answer": {
+      "cv_auc_train": 0.5,
+      "test_auc": 0.5,
+      "test_auc_95ci": [
+        0.5,
+        0.5
+      ],
+      "test_average_precision": 0.4162303664921466
+    },
+    "Logistic regression": {
+      "cv_auc_train": 0.7256182344158268,
+      "test_auc": 0.6964210170065148,
+      "test_auc_95ci": [
+        0.6438014775286021,
+        0.7510635301879978
+      ],
+      "test_average_precision": 0.5953835631876614
+    },
+    "Random forest": {
+      "cv_auc_train": 0.7229644923478911,
+      "test_auc": 0.6950390613983135,
+      "test_auc_95ci": [
+        0.6429033033843062,
+        0.7532665678028657
+      ],
+      "test_average_precision": 0.6161412752912834
+    },
+    "Gradient boosting": {
+      "cv_auc_train": 0.6994774169466217,
+      "test_auc": 0.67385847646445,
+      "test_auc_95ci": [
+        0.6192477098129462,
+        0.7308510807405899
+      ],
+      "test_average_precision": 0.6004628719672076
+    }
+  },
+  "best_model_by_cross_validation": "Logistic regression",
+  "importance": {
+    "span_days": 0.16298145171146258,
+    "is_organization": 0.01513946470372554,
+    "avg_message_length": 0.011060345394891346,
+    "active_days": 0.0074437581671694935,
+    "late_share": 0.0032866100722940125,
+    "top_day_share": 0.0029885965159675973,
+    "lang_TypeScript": 0.0029763751398406628,
+    "median_gap_days": 0.002821257673613927,
+    "n_authors": 0.0026050333267524707,
+    "merge_share": 0.002425473108271884
+  },
+  "alive_rate_by_commits": {
+    "1-2": [
+      0.20496894409937888,
+      161
+    ],
+    "3-5": [
+      0.24404761904761904,
+      168
+    ],
+    "6-10": [
+      0.37254901960784315,
+      204
+    ],
+    "11-25": [
+      0.45,
+      220
+    ],
+    "26+": [
+      0.6008064516129032,
+      248
+    ]
+  }
+}
